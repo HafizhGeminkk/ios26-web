@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4a66dc">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="iOS 26 Web">
+  <title>iOS 26 Web · Liquid Glass</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main id="device" class="device" aria-label="Simulator iOS 26">
+    <div class="wallpaper" aria-hidden="true"></div>
+    <header class="status">
+      <button id="notification-trigger" aria-label="Buka Pusat Notifikasi"><span data-time></span></button>
+      <button id="control-trigger" aria-label="Buka Pusat Kontrol"><span id="status-icons" aria-hidden="true"></span></button>
+    </header>
+    <button id="island" class="island" aria-label="Dynamic Island" aria-expanded="false"><span class="island-cam"></span><span class="island-live"><span class="island-art"></span><span class="island-text"><b>Sedang Diputar</b><small>Liquid Glass · iOS 26</small></span><span class="island-bars"><i></i><i></i><i></i><i></i></span></span></button>
+    <section id="lock" class="lock screen" aria-label="Layar kunci">
+      <div class="lock-clock"><span id="lock-symbol" hidden></span><p id="lock-date"></p><strong id="lock-time"></strong></div>
+      <div class="lock-bottom">
+        <div class="lock-notes">
+          <div class="lock-note glass"><span class="note-icon" id="note-icon-1"></span><div><b>Pesan</b><small>sekarang</small><p>Hai! Selamat datang di tampilan baru dengan Liquid Glass.</p></div></div>
+          <div class="lock-note glass"><span class="note-icon" id="note-icon-2"></span><div><b>Kalender</b><small>5 mnt lalu</small><p>Tidak ada acara hari ini.</p></div></div>
+        </div>
+        <div class="lock-footer"><span class="lock-round glass" id="lock-torch"></span><button id="unlock">Gesek ke atas untuk membuka</button><span class="lock-round glass" id="lock-cam"></span></div>
+      </div>
+    </section>
+    <section id="home" class="home screen" aria-label="Layar utama" hidden>
+      <div id="pages" class="pages">
+        <div class="page">
+          <div class="widgets">
+            <button class="widget weather-widget glass" data-app="weather"><span>JAKARTA</span><strong>29°</strong><span id="weather-glyph" class="weather-glyph"></span><small>Cerah berawan</small><small>T:31° R:24°</small></button>
+            <button class="widget calendar-widget glass" data-app="calendar"><span id="weekday"></span><strong id="day"></strong><small id="month"></small><small class="event">Tidak ada acara hari ini</small></button>
+          </div>
+          <div id="primary-apps" class="app-grid"></div>
+        </div>
+        <div class="page" hidden>
+                    <div id="secondary-apps" class="app-grid"></div>
+        </div>
+      </div>
+      <div class="home-footer">
+        <div class="dots" aria-label="Halaman"><button class="active" data-page="0" aria-label="Halaman 1" aria-current="page"></button><button data-page="1" aria-label="Halaman 2"></button></div>
+        <button id="search-trigger" class="search-pill glass">Cari</button>
+        <div id="dock" class="dock glass" aria-label="Dock"></div>
+      </div>
+    </section>
+    <section id="app" class="app screen" aria-label="Aplikasi" hidden>
+      <header class="app-header"><button id="app-back" aria-label="Kembali ke layar utama">‹</button><span id="app-label"></span></header>
+      <div id="app-content" class="app-content"></div>
+    </section>
+    <section id="overlay" class="overlay screen" hidden>
+      <div class="overlay-top"><div><p class="eyebrow" id="overlay-date" data-date></p><h1 id="overlay-title"></h1></div><button id="overlay-close" class="glass" aria-label="Tutup">×</button></div>
+      <div id="overlay-content"></div>
+    </section>
+    <button id="home-indicator" class="home-indicator" aria-label="Kembali atau buka layar utama"></button>
+    <div id="dimmer" aria-hidden="true"></div>
+  </main>
+</body>
+</html>

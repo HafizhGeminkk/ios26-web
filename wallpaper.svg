@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 896" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2=".35" y2="1">
+      <stop stop-color="#3f5fd6"/><stop offset=".38" stop-color="#6f8cf0"/><stop offset=".7" stop-color="#9db4fb"/><stop offset="1" stop-color="#5a6fe0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".8" cy=".22" r=".7"><stop stop-color="#dfe8ff" stop-opacity=".85"/><stop offset="1" stop-color="#dfe8ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="deep" cx=".1" cy=".95" r=".75"><stop stop-color="#2a3fb8" stop-opacity=".9"/><stop offset="1" stop-color="#2a3fb8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".5"/><stop offset="1" stop-color="#8aa2ff" stop-opacity=".05"/></linearGradient>
+    <linearGradient id="r2" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#c9d6ff" stop-opacity=".55"/><stop offset="1" stop-color="#4c63dc" stop-opacity=".1"/></linearGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="414" height="896" fill="url(#base)"/>
+  <rect width="414" height="896" fill="url(#glow)"/>
+  <rect width="414" height="896" fill="url(#deep)"/>
+  <g filter="url(#b)">
+    <path d="M-60 520C60 380 210 420 300 300S470 120 520 160V620C400 560 300 640 180 700S-20 700-60 760Z" fill="url(#r1)"/>
+    <path d="M-80 760C80 640 200 760 330 660S480 520 520 560V980H-80Z" fill="url(#r2)"/>
+    <path d="M-40 200C80 120 160 220 260 150S400 20 470 40V-40H-40Z" fill="#ffffff" opacity=".18"/>
+  </g>
+</svg>
